@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Viper</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel" aria-label="Neon Viper game">
+        <header class="topbar">
+          <div>
+            <p class="kicker">Cyberpunk Arcade</p>
+            <h1>Neon Viper</h1>
+          </div>
+          <div class="stats" aria-label="Game stats">
+            <div>
+              <span>Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span>Best</span>
+              <strong id="best">0</strong>
+            </div>
+            <div>
+              <span>Speed</span>
+              <strong id="speed">1x</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="board-wrap">
+          <canvas id="game" width="720" height="720" aria-label="Snake game board"></canvas>
+          <div class="overlay is-visible" id="overlay">
+            <div class="overlay-panel">
+              <p id="statusText">Ready</p>
+              <button class="primary-action" id="startButton" type="button">Start</button>
+            </div>
+          </div>
+        </div>
+
+        <footer class="controls" aria-label="Game controls">
+          <button type="button" class="icon-button" data-dir="up" title="Up" aria-label="Up">^</button>
+          <div class="control-row">
+            <button type="button" class="icon-button" data-dir="left" title="Left" aria-label="Left">&lt;</button>
+            <button type="button" class="icon-button" id="pauseButton" title="Pause" aria-label="Pause">||</button>
+            <button type="button" class="icon-button" data-dir="right" title="Right" aria-label="Right">&gt;</button>
+          </div>
+          <button type="button" class="icon-button" data-dir="down" title="Down" aria-label="Down">v</button>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
